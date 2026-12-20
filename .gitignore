@@ -1,0 +1,12 @@
+/work/
+/outputs/
+*.save
+*.dll
+*.pdb
+*.log
+*.zip
+*.vdf
+.env*
+__pycache__/
+Yuhuan-transfer-*/
+YuhuanBackups/

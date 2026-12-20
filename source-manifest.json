@@ -1,0 +1,433 @@
+{
+  "containsSaves": false,
+  "type": "runtime-source-and-owned-assets",
+  "containsOriginalPhotos": false,
+  "schema": 1,
+  "files": [
+    {
+      "path": "src\\SandrockCat.Appearance\\AppearanceMarker.cs",
+      "sha256": "0FE34F1D2177179BD729E75305F6806707D8CB36147C6D070E75E2DA489B4ABB"
+    },
+    {
+      "path": "src\\SandrockCat.Appearance\\FrameComparison.cs",
+      "sha256": "B9239168B21C74BFC2538EF1D85E487B8B559EB00524D29158AB72AB3094BE23"
+    },
+    {
+      "path": "src\\SandrockCat.Appearance\\FrameTrace.cs",
+      "sha256": "F1241CCE2DB993270ADD4F2720DFF1D9F7E5F865FF9A233A6C8BC0F9123C8313"
+    },
+    {
+      "path": "src\\SandrockCat.Appearance\\NativeLook.cs",
+      "sha256": "F1EF3C0EE241EBE0C92092E5D67F27ACCB649397207570A3F0D6AA0BF2F52C3B"
+    },
+    {
+      "path": "src\\SandrockCat.Appearance\\PetPanels.cs",
+      "sha256": "5EF89086257D638F75E453749DBA0FE45F25816128FB5756905CD230C5307667"
+    },
+    {
+      "path": "src\\SandrockCat.Appearance\\PetPortraits.cs",
+      "sha256": "47C46DB61D2CC0EA9E19F9CFBE7055E0BE40065330ABCF1E0293718239B78EA6"
+    },
+    {
+      "path": "src\\SandrockCat.Appearance\\Plugin.cs",
+      "sha256": "4B70555A411628E5B1157B4BB8B9D85C5CE726051DC2E5F656142D698506121F"
+    },
+    {
+      "path": "src\\SandrockCat.Identity\\CatProfile.cs",
+      "sha256": "1FF80875AE043DFA78FC782646FB2E506F96D25E439D54554D261EB898D48DF1"
+    },
+    {
+      "path": "src\\SandrockCat.Identity\\IdentityPolicy.cs",
+      "sha256": "14BFC573458B13D053CD3946450B2AE55A96F04AF9AE7DB8CD2C59FAB32F2639"
+    },
+    {
+      "path": "src\\SandrockCat.Identity\\Plugin.cs",
+      "sha256": "CA27EBFE79E377F55E4B98CA26418831A358A75952EA27F0E5BB7ADFC8415DA4"
+    },
+    {
+      "path": "src\\SandrockCat.IdentityDraft\\CatalogDraft.cs",
+      "sha256": "12412D273FC6937F8BBF11CC3636505499DD6D567DAFB86EDEB01B8DC00452CC"
+    },
+    {
+      "path": "src\\SandrockCat.IdentityDraft\\CatConfigurationDraft.cs",
+      "sha256": "A0D17510A862378923C3ED8D5B0D1DFF5169B7DBFCB07A81C505FF83E5233EBB"
+    },
+    {
+      "path": "src\\SandrockCat.Probe\\ArchiveReadScope.cs",
+      "sha256": "318D08E5970BCFE7992389222C33227C749AEE740C4623FE9F9CFC2C67132E7E"
+    },
+    {
+      "path": "src\\SandrockCat.Probe\\GameplayWatch.cs",
+      "sha256": "E03806C547CE852DEF5366F414012D40A0BD43FB0F1D087598FD548CE472013B"
+    },
+    {
+      "path": "src\\SandrockCat.Probe\\PatchDiagnostics.cs",
+      "sha256": "7D1B6F99E31D606A53A7EE019270E0DD0DDC7B453459E9A494FC45CC7BF1FC5F"
+    },
+    {
+      "path": "src\\SandrockCat.Probe\\Plugin.cs",
+      "sha256": "8D319C3B600E37442ACDB7D2AFDBBB984187AB1220104EFCF92DAA33C7A51070"
+    },
+    {
+      "path": "src\\SandrockCat.Probe\\ProcessPatchLifetime.cs",
+      "sha256": "E458FC9186B97B5E3336A45A8322864068006C51DCB40541BB00A67B734ACFCA"
+    },
+    {
+      "path": "src\\SandrockCat.Sandbox\\IoJournal.cs",
+      "sha256": "95450C9D47AE1E8DB6DFF5206714376BA42BD491236A1DB64B28EE8E67F7B99C"
+    },
+    {
+      "path": "src\\SandrockCat.Sandbox\\PathPolicy.cs",
+      "sha256": "19077ECAF7C158A7BB3BB9E89FB0E09AD019159B52F703358A6CF5848F6E2469"
+    },
+    {
+      "path": "src\\SandrockCat.Sandbox\\Plugin.cs",
+      "sha256": "8873AB41B40BA180B2848F621DEC3D565F6D3E2B2D1E5CDE36DBE7ED0D94512B"
+    },
+    {
+      "path": "src\\SandrockCat.Sandbox\\SandboxNotice.cs",
+      "sha256": "B2769545C99DFF629C208AC3674954EBE5EF323142B345695A63F47E89C66084"
+    },
+    {
+      "path": "src\\Shared\\RuntimeLayout.cs",
+      "sha256": "6629096F7D6D34614B573DE2A6140E5A8D096416C9049864E91854593BE79D5F"
+    },
+    {
+      "path": "scripts/Build-Probe.ps1",
+      "sha256": "FDDCCDB1C0EDAB446823097D72D69707001756F47862F4E75A1653809830CADA"
+    },
+    {
+      "path": "scripts/Build-IdentityDraft.ps1",
+      "sha256": "092B4CBF5BF8E1F9EF8BF7A6558B2E5BB4691B715CF8E0885CC702D315317B98"
+    },
+    {
+      "path": "scripts/Build-Appearance.ps1",
+      "sha256": "1D938D5A3D823B681C68ED361DB0EA06BD0BF4963E25767150A2196A1C369072"
+    },
+    {
+      "path": "scripts/BuildEvidence.ps1",
+      "sha256": "205861211541C00BF38230E1A978023547082DCE52F0A28483D08D2D599688BF"
+    },
+    {
+      "path": "scripts/Build-PortableSource.ps1",
+      "sha256": "61892DA26EBFCA2D6197E13C90A9A2CE4D27AE6DF4B4EDB59FCF7506F6399AE5"
+    },
+    {
+      "path": "scripts/Prepare-PortablePackage.ps1",
+      "sha256": "BDD4A0A88E55982BA294C513339494870B0E5D5DBBF9E7900B0F5F2EA9197D56"
+    },
+    {
+      "path": "scripts/Collect-TestEvidence.ps1",
+      "sha256": "FA75C0D33862966BAB0AFD67BF91C4EEDAD0CA0A1C7E44F6B20000BDEC5CD4CF"
+    },
+    {
+      "path": "scripts/Get-DesktopReadiness.ps1",
+      "sha256": "177BBCE4E89B8F5BEE89CD7AD32372BAA3850BEFABF5E0EBD474215CDFEF1D08"
+    },
+    {
+      "path": "scripts/DesktopReadinessPolicy.ps1",
+      "sha256": "DDC18FBD3A457A434176997C9C38D2C1D38AF75F4962795321986EC2EC54373C"
+    },
+    {
+      "path": "scripts/verify_roundtrip.py",
+      "sha256": "79FDA8FA7B60FC238B71132ABE1EC7D6AB846576D6A9D62690E981A7DCD5097D"
+    },
+    {
+      "path": "scripts/verify_cat_identity.py",
+      "sha256": "51EF08A2CD4C094905D4E41B9D98008206D8C83FCAAC48E4BADD8FB47A7FFC73"
+    },
+    {
+      "path": "scripts/verify_cat_continuity.py",
+      "sha256": "DADBF929771EAFFD2B921E24218D0861D7433AE724D4039B13F6864590D2888B"
+    },
+    {
+      "path": "scripts/Test-IdentityRuntime.ps1",
+      "sha256": "B799AEBBD5CA072FCDE18FAF543ECE808CACCDF3715C065DCBC68779BE45FD93"
+    },
+    {
+      "path": "scripts/Test-NativeLook.ps1",
+      "sha256": "7211B65DE6F09817546C2E0EFA38DAE6FA9598BF13D10322CACCA9500676799F"
+    },
+    {
+      "path": "scripts/Test-AppearanceMarker.ps1",
+      "sha256": "9BF1828F7C5F4D3AAE1C5A38E786722F8AC396BF25687B23A1BED3185337947D"
+    },
+    {
+      "path": "tests/IdentityRuntimeTests.cs",
+      "sha256": "2A5E6925A041EAD49F6D47EC788E98B26F909974917BBA145CDC50C03DB97DA6"
+    },
+    {
+      "path": "tests/NativeLookTests.cs",
+      "sha256": "9FEA37C8213C556FF2D5A82C46F90104D559B0A3C7E9B7C3471EFE0D2D892146"
+    },
+    {
+      "path": "tests/AppearanceMarkerTests.cs",
+      "sha256": "4504254670BE5AA9547F45FD472575078C1A712CE5EEC6414DFD8EA58EF82C1F"
+    },
+    {
+      "path": "scripts/SteamLaunchGuard.ps1",
+      "sha256": "0482CF631EC28890BFA10E56056FC5F21187D18D90125FAB458979494C1EFD2C"
+    },
+    {
+      "path": "tests/SteamLaunchGuardTests.ps1",
+      "sha256": "1784B5941E1D9152818F903449DB936685BB7EB6168153A510277C7FEBE0E7E6"
+    },
+    {
+      "path": "scripts/Launch-IsolatedTest.ps1",
+      "sha256": "D19EB8E16812C8435AD1C7602749B0191EA4B98A3F6F611DC6DEBA20E1B3B5DF"
+    },
+    {
+      "path": "scripts/SaveSnapshot.ps1",
+      "sha256": "C5A2FA55EBE1D339E2931C9AE95F20A8B57D091459400607332D52CC92749AEA"
+    },
+    {
+      "path": "scripts/TestProcessIdentity.ps1",
+      "sha256": "E14E7567873D7ACD28A228A13019F50FBFC52083BBCAF0D34A4026473DEF905E"
+    },
+    {
+      "path": "scripts/Check-SaveSnapshot.ps1",
+      "sha256": "7E18096C0F679ECB728EE98F210AE9B21E8CF422056A4E568D87C467537199AF"
+    },
+    {
+      "path": "scripts/Backup-Saves.ps1",
+      "sha256": "329C06E1BF8EA6C65E63D3BCC46D853741CB7EFCDC3E57AF77C2827DE0A1C8B4"
+    },
+    {
+      "path": "tests/SaveSnapshotTests.ps1",
+      "sha256": "4F99769C4538D9FFA7710F9654B454F7C263748410E61B47153886A19D1BCD5C"
+    },
+    {
+      "path": "tests/GameplayWatchTests.cs",
+      "sha256": "297B2295610941745082642ED0508A34C3A11CE767368F28D97D471A7719B4E0"
+    },
+    {
+      "path": "scripts/Test-GameplayWatch.ps1",
+      "sha256": "113AE14618B02D578814B3773BE4B2ED244F920F516476A012C7E90CE506F12C"
+    },
+    {
+      "path": "assets/yuhuan/portraits/sleep.svg",
+      "sha256": "E4AE2B0C834D4DB9187693D5378BB6D9618DEBF3D5D0ABEE49387EFC43D5E899"
+    },
+    {
+      "path": "assets/yuhuan/portraits/play.svg",
+      "sha256": "47DEF1C709CE1608B98B2972572AC9C5253ABF19388DACCC5A075BD118C86354"
+    },
+    {
+      "path": "assets/yuhuan/portraits/head.svg",
+      "sha256": "E734065B534F47602031B6CA5C8FF5BF932426ECAFB98AC5BA7C466A92AE17D9"
+    },
+    {
+      "path": "assets/yuhuan/portraits/sitting.svg",
+      "sha256": "7BC4A2801E6945AEAE68C172FBF819B4CAB82FF087E7E4DD568F8EB44D0E6E5C"
+    },
+    {
+      "path": "tests/DesktopReadinessTests.ps1",
+      "sha256": "03EACBF59D0F5FACF60AC734DA436F979C89DFE9A8BC7D9469B485A3B90532A4"
+    },
+    {
+      "path": "tests/EvidenceCollectionTests.ps1",
+      "sha256": "CD0A6F5F86827BC81FF4259BC17E4F630CCCE3A0F1F5B10FEB7A972716D955B5"
+    },
+    {
+      "path": "tests/test_roundtrip_evidence.py",
+      "sha256": "6E3F347AE0C03771D4AE82AAA20CA0966E783D331266D1F561B2974E7C64B984"
+    },
+    {
+      "path": "tests/test_cat_identity_evidence.py",
+      "sha256": "BE0301293E36CF5E6FC8971876AA756BD5DEF66BC5F1C28B8C0551B9004959AF"
+    },
+    {
+      "path": "tests/test_cat_continuity_evidence.py",
+      "sha256": "69EFE60C849FE662E310806A97B4596DC3E79D5BF2CFBF7434BF6A353A706518"
+    },
+    {
+      "path": "portable/Install.ps1",
+      "sha256": "FEEEAC679A189A6CB52EE74D8D25FCC368CF271D8F973EB1BBEEAEA049B1AD67"
+    },
+    {
+      "path": "portable/Uninstall.ps1",
+      "sha256": "0F1E1FBBBAFB1F217D761849E443404CE43364EDDB86328F5D93226C2896DF3A"
+    },
+    {
+      "path": "portable/Adopt-Yuhuan.ps1",
+      "sha256": "45D070C7F9B91FA1B420011AB1EC0AEADF87DD869506C2B80B51BACB9C43AC96"
+    },
+    {
+      "path": "portable/Manage-Yuhuan.ps1",
+      "sha256": "B220F75291F82890669B7E64FEB8EF869685EA89C1832FEBC514E60053F84FE5"
+    },
+    {
+      "path": "portable/Yuhuan.cmd",
+      "sha256": "93EC53B3A6EADF85A2E2A8BB94BF0EF966DE1BFF92E426C16EDF54FE0D13C35A"
+    },
+    {
+      "path": "portable/cat-profile.json",
+      "sha256": "CAC449BCE387CCAA4AF2480F874A1C735F4B50FF310CC6FC7102A7CC8EE24071"
+    },
+    {
+      "path": "portable/使用说明.md",
+      "sha256": "6F38FE0E4240BB6583505C6A8DD50F733F7831BC59A008AEC4EE5056A993C2C7"
+    },
+    {
+      "path": "assets/yuhuan/portraits/sleep.png",
+      "sha256": "4A7B08D4C71A36701D953161CC44B91653A6D12CBB903D2DCA30E86E412428C8"
+    },
+    {
+      "path": "assets/yuhuan/portraits/play.png",
+      "sha256": "85E298191A0D66C0DB7CB3A58897137061208C9AB3D6A1967AD2623A777D5DF6"
+    },
+    {
+      "path": "assets/yuhuan/portraits/head.png",
+      "sha256": "997F561FA66DE76D52B201E7E9E87230B944B4102B26DDA107C4348510E8D6D2"
+    },
+    {
+      "path": "assets/yuhuan/portraits/sitting.png",
+      "sha256": "368EBBC34D95074A9A3EEAB8F30C5AB30EF8888CF47D7D922E36D5EED58FB659"
+    },
+    {
+      "path": "assets/yuhuan/native-v1/coat.png",
+      "sha256": "0686C3D3B6DDAD8AA60CF33AFFB29F4F39C4B72DA9125A8CDE454463F49A6177"
+    },
+    {
+      "path": "assets/yuhuan/native-v1/iris.png",
+      "sha256": "55C6AEF9029D84780EF0F770D187EC0935B0D0DEEBE621026F388964158426E6"
+    },
+    {
+      "path": "assets/yuhuan/native-v1/look17.bin",
+      "sha256": "FCA9A627778DBF3748BA2FA25CDA29F055CCE4B96F3BD96217DD42168E41ADA4"
+    },
+    {
+      "path": "scripts/check_game_frames.py",
+      "sha256": "B9381C732630C416ADE34B4F5171F97D1BDC2634B33987BE49F5CBF7B90459EA"
+    },
+    {
+      "path": "scripts/check_scene_identity.py",
+      "sha256": "2AF0F1858C18E6D5D37900F4C2AED391DD941D79324000E91D1AFE866BA36014"
+    },
+    {
+      "path": "scripts/check_pet_meal.py",
+      "sha256": "CD71E4872272662655D5D7CCE4E0DF665A95F2A6180E60BBD0B4EDF73CB5F580"
+    },
+    {
+      "path": "tests/test_pet_meal.py",
+      "sha256": "FF065E015F53B651010247CBC9DF4665541A0E9C9D903DC933F4652982F24813"
+    },
+    {
+      "path": "tests/test_scene_identity.py",
+      "sha256": "CC4F8640B89E1644A5470527B4D44C338DF7E07BBEA0C7A7CBE6B5DEC8E3FBA2"
+    },
+    {
+      "path": "tests/test_game_frames.py",
+      "sha256": "9D9CC09C5CAE0E8CAE2A5FA2B13B0C2E8A9A0251645EBA5D94B5B57224803575"
+    },
+    {
+      "path": "scripts/Test-GameFrames.ps1",
+      "sha256": "1A8D2FA7C36054DAC6B5BDDD7DA0591D6C90A772EBC770FEAE19A1245F360AD7"
+    },
+    {
+      "path": "scripts/Test-FrameCollector.ps1",
+      "sha256": "3FE40337BFD5E56E6BCEFD30D0A03F3DD75F2C6DFB6A9006B775B02BC6E17D8E"
+    },
+    {
+      "path": "tests/FrameComparisonTests.cs",
+      "sha256": "D37D808329ECF15941E35B63590B2CF9828A6AD357F4384854CC453B3181CF79"
+    },
+    {
+      "path": "scripts/Test-PathPolicy.ps1",
+      "sha256": "6D2E2C9A36E0F2E3048106EDD1BCA380E5C0A2BECF697D9C1F0F18831254126D"
+    },
+    {
+      "path": "tests/PathPolicyTests.cs",
+      "sha256": "5E1AB9709BFD452D3DBD3D244D60A42B90CDB020767562B1D5EFE469AB165B85"
+    },
+    {
+      "path": "scripts/check_pet_activity.py",
+      "sha256": "573D5FB41EECA6FDDD853D479BC863C49AD23789CA13B8E65D4E2193B40524C3"
+    },
+    {
+      "path": "tests/test_pet_activity.py",
+      "sha256": "22B27D23708A2B744B5359CE4686C2E5BD6ABEE733897F83904D6D2DA62A4A0E"
+    },
+    {
+      "path": "tests/test_frame_trace.py",
+      "sha256": "4659206C4643BA728A1A369A05BE3C48D7CC821DEF6DF826022FEDCB047DBC7E"
+    },
+    {
+      "path": "scripts/Test-FrameTrace.ps1",
+      "sha256": "CBF1CCB030B00F00B7DA8E137D799681BA933216AB07A4E57757DCD0D4EB77F9"
+    },
+    {
+      "path": "tests/FrameTraceTests.cs",
+      "sha256": "19C75CFF0EAFCB395F58D9341F0659B09255ACA5CDFB0E59BBE6283D35F148DF"
+    },
+    {
+      "path": "scripts/check_frame_trace.py",
+      "sha256": "55C52A1A9D3F1AC4ADDAA29853237D96FBD1ACF15F4C4BB59DEFCAD175104BCF"
+    },
+    {
+      "path": "scripts/check_load_window.py",
+      "sha256": "39708ABBA44F252E2AE67D5FDF45F813ECAAE4598C171B1F786C3E129ABC5B6B"
+    },
+    {
+      "path": "tests/test_load_window.py",
+      "sha256": "EE061B9DF790FE27660412A9D462E48932DD4DD4F6E9EFD3DA925EEB4B5BAC9E"
+    },
+    {
+      "path": "scripts/Test-PetPanels.ps1",
+      "sha256": "CB211A793AF455137318D6034658292B9B924C348CEC1D728D728FD5CC5B5BCB"
+    },
+    {
+      "path": "tests/PetPanelsTests.cs",
+      "sha256": "39F17ED348F293F96B4B565A6CDD4BBB736B0322603C162FE9B9E43143C49C46"
+    },
+    {
+      "path": "scripts/Measure-NativeLook.ps1",
+      "sha256": "E231275CB35C85C4446B24CC874F73729BCA6D1E8868AEC27F03DE812127AA6E"
+    },
+    {
+      "path": "tests/NativeLookCost.cs",
+      "sha256": "63B7F727205903E74C6300166A9D1258643A1D902D6D3A10218F1D1B1E26F48E"
+    },
+    {
+      "path": "src/SandrockCat.Appearance/LoadPacing.cs",
+      "sha256": "9736BB097A5754ADDA270B131243FB0F454737310CF64376961743138D84BC79"
+    },
+    {
+      "path": "tests/LoadPacingTests.cs",
+      "sha256": "76F7072E0FDD65A7373FDC6C6FF70F0BD5D3C03AF7F3E7BF7040DE7ABFFC465B"
+    },
+    {
+      "path": "scripts/Test-LoadPacing.ps1",
+      "sha256": "FDFE937EE0D9EEB02024CBAAA7A61A4045FF15AFC8CEB399BB45A190044ED075"
+    },
+    {
+      "path": "assets/yuhuan/approved-look.json",
+      "sha256": "5854E725AA1A1A354FD6235647B56A4AB588FC2AD45D7335BC0C59E14556D1D2"
+    },
+    {
+      "path": "scripts/Check-FrozenLook.ps1",
+      "sha256": "626DF992C12B8CB5A77624BD26BAE5A8543EA25C6023096265739FC5E5890D88"
+    },
+    {
+      "path": "scripts/Measure-OwnedRoot.ps1",
+      "sha256": "9ADD2E0E64E7DE958B1C4A00D0701A9F928B21FE9D76B98ED415262640ACF47A"
+    },
+    {
+      "path": "tests/OwnedRootBench.cs",
+      "sha256": "FA3BC40D5E8B6EB25E81F3E56489BAD5F1802F22DCAC8B46CE802257BB44AE97"
+    },
+    {
+      "path": "scripts/check_performance_pair.py",
+      "sha256": "EB16491C465192F0A3981F108306A25756607A607747D768A31D271900ED4531"
+    },
+    {
+      "path": "tests/test_performance_pair.py",
+      "sha256": "F5B6C67D2F3C0AD4A484DF44C34C32426D7C288BA95FA33DE8BBC5497991E47D"
+    },
+    {
+      "path": "scripts/Test-LiveRoot.ps1",
+      "sha256": "C9BB0A32D61C0A0226627FEDD53C2955E1ED4A66CAB520313F89584F01D5EDB0"
+    }
+  ],
+  "containsGameLibraries": false
+}
